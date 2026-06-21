@@ -1,21 +1,17 @@
-Project Title
+Data-Cleaning-Visualization/
 
-Data Cleaning and Visualization of Student Performance Dataset
-
-Technologies
-Python
-Pandas
-Matplotlib
-Seaborn
-Jupyter Notebook
-Tasks
-->Remove missing values
-->Remove duplicates
-->Detect outliers
--> Create visualizations:
-
-Bar Chart
-Histogram
-Box Plot
-Heatmap
-
+│
+├── data/
+│     student_performance.csv
+│
+├── notebook/
+│     Data_Cleaning_Visualization.ipynb
+│
+├── images/
+│     histogram.png
+│     boxplot.png
+│     heatmap.png
+│
+├── README.md
+│
+└── requirements.txt
